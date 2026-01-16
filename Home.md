@@ -66,8 +66,6 @@ qemu-system-i386 -drive format=raw,file=disk.img
 
 ---
 
-## 4. Interrupt Services
-```markdown
 # Interrupt Services
 
 QuarkBIOS implements a minimal subset of BIOS interrupts:
